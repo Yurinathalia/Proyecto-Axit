@@ -1,0 +1,1123 @@
+body {
+    margin: 0%;
+}
+
+header {
+    background-image: url('../assets/images/banner-bk.jpg');
+}
+
+.ear {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 700px;
+    padding-top: 50px;
+}
+
+.ear img {
+    width: 70px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav h3 {
+    color: white;
+}
+
+.a {
+    padding-top: 50px;
+    padding-left: 150px;
+}
+
+.a h1 {
+    color: white;
+    font-size: 70px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 600px;
+}
+
+.a p {
+    color: white;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 700px;
+    padding-bottom: 30px;
+}
+
+.a button {
+    background-color: rgb(35, 245, 175);
+    margin-bottom: 30px;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 15px;
+    color: rgb(1, 1, 73);
+}
+
+/* SEGUNDA PARTE */
+
+.pro {
+    display: flex;
+    justify-content: center;
+    padding-top: 90px;
+}
+
+.pro h1 {
+    font-size: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.tres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.imagenes {
+    width: 400px;
+}
+
+.imagenes img {
+    padding-left: 100px;
+}
+
+.imagenes h2 {
+    display: flex;
+    justify-content: center;
+    color: rgb(39, 39, 39);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.imagenes p {
+    text-align: center;
+    color: rgb(39, 39, 39);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* TERCERA PARTE */
+
+.take {
+    background: linear-gradient(168deg, white 50%, #00f5a4 50%);
+}
+
+.lo {
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 200px;
+    gap: 50px;
+}
+
+.loo {
+    width: 700px;
+    padding-left: 100px;
+}
+
+.loo h2 {
+    font-size: 45px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.loo p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+}
+
+.img1 img {
+    width: 480px;
+
+}
+
+.img2 img {
+    width: 480px;
+    padding-left: 150px;
+}
+
+.mitad {
+    padding-top: 170px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+
+.sa {
+    width: 500px;
+}
+
+.sa h2 {
+    font-size: 45px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.sa p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+}
+
+.buton button {
+    padding: 15px 25px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    background-color: rgb(1, 1, 66);
+    border: none;
+}
+
+/* CUARTA PARTE */
+
+.titu {
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.titu h1 {
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.fichas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.ficha {
+    width: 300px;
+    padding-bottom: 50px;
+}
+
+.fich {
+    width: 400px;
+    background-color: rgb(1, 1, 60);
+}
+
+.ficha {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.fich {
+    text-align: center;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+span {
+    font-size: 70px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.free button {
+    border: 2px solid rgb(0, 0, 55);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 55);
+    font-size: 15px;
+}
+
+.fre button {
+    border: none;
+    background-color: aqua;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 55);
+    font-size: 15px;
+}
+
+/* QUINTA PARTE */
+
+.im {
+    background-color: rgb(193, 191, 191);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    justify-content: center;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+/* ULTIMA PARTE */
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    background: url("../assets/images/contact-bk.jpg");
+}
+
+.contact-info {
+    width: 40%;
+}
+
+.contact-info h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* Formulario */
+.contact-form {
+    width: 50%;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.field label {
+    margin-bottom: 6px;
+    font-size: 18px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.field input,
+.field textarea {
+    background: transparent;
+    border: 2px solid #0dffbd;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.field textarea {
+    height: 150px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 18px 0;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: #00ffbf;
+    color: #000;
+    border: none;
+    border-radius: 40px;
+}
+
+footer {
+    background: #0b1b2b;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+footer p {
+    color: #bfbfbf;
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+footer .social {
+    margin-top: 15px;
+}
+
+footer .social img {
+    width: 40px;
+    margin: 0 10px;
+}
+
+/* MEDIA CUERIES */
+
+@media (max-width: 1280px) {
+
+    /* PRIMERA PARTE */
+
+    .loo {
+        width: 500px;
+    }
+
+    .take {
+        padding-top: 350px;
+    }
+
+    .lo {
+        padding-top: 5px;
+    }
+
+}
+
+@media (max-width:1279px) and (min-width:921px) {
+
+    /* PRIMERA PARTE */
+
+    .get {
+        width: 100%;
+    }
+
+    .ear {
+        gap: 100px;
+    }
+
+    nav h3 {
+        font-size: 13px;
+    }
+
+    .a h1 {
+        font-size: 40px;
+        width: 300px;
+    }
+
+    .a p {
+        font-size: 10px;
+        width: 300px;
+    }
+
+    /* SEGUNDA PARTE */
+
+    .pro h1 {
+        font-size: 40px;
+    }
+
+    .imagenes {
+        width: 300px;
+    }
+
+    .imagenes img {
+        width: 120px;
+    }
+
+    .imagenes h2 {
+        font-size: 20px;
+    }
+
+    .imagenes p {
+        font-size: 10px;
+    }
+
+    /* TERCERA PARTE */
+
+    .take {
+        padding-top: 50px;
+        background: linear-gradient(168deg, white 50%, #00f5a4 50%);
+    }
+
+    .loo {
+        width: 300px;
+    }
+
+    .loo h2 {
+        font-size: 30px;
+    }
+
+    .img1 img {
+        width: 400px;
+    }
+
+    .loo p {
+        font-size: 10px;
+    }
+
+    .mitad {
+        padding-top: 50px;
+    }
+
+    .img2 img {
+        width: 400px;
+        padding-left: 50px;
+    }
+
+    .sa {
+        width: 350px;
+    }
+
+    .sa h2 {
+        font-size: 40px;
+    }
+
+    .sa p {
+        font-size: 10px;
+    }
+
+    /* CUARTA PARTE */
+
+    .ficha {
+        width: 200px;
+    }
+
+    .ficha h2 {
+        font-size: 20px;
+    }
+
+    .ficha p {
+        font-size: 10px;
+    }
+
+    .fich {
+        width: 200px;
+    }
+
+    .fich h2 {
+        font-size: 20px;
+    }
+
+    .fich p {
+        font-size: 10px;
+    }
+
+    span {
+        font-size: 50px;
+    }
+
+    /* QUINTA PARTE */
+
+    .im img {
+        width: 70px;
+    }
+
+    .im {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    /* ULTIMA PARTE */
+
+    .contact-info h1 {
+        font-size: 40px;
+    }
+
+    .contact-info p {
+        font-size: 10px;
+    }
+
+    .field {
+        font-size: 15px;
+    }
+
+    .field input {
+        padding: 5px 0px;
+    }
+
+    .field textarea {
+        height: 100px;
+    }
+
+}
+
+@media (max-width:920px) and (min-width:769px) {
+
+    /* PRIMERA PARTE */
+
+    .get {
+        width: 100%;
+    }
+
+    .ear {
+        gap: 100px;
+    }
+
+    nav h3 {
+        font-size: 13px;
+    }
+
+    .a h1 {
+        font-size: 30px;
+        width: 300px;
+    }
+
+    .a p {
+        font-size: 10px;
+        width: 300px;
+    }
+
+    /* SEGUNDA PARTE */
+
+    .pro h1 {
+        font-size: 30px;
+    }
+
+    .imagenes {
+        width: 200px;
+    }
+
+    .imagenes img {
+        width: 120px;
+    }
+
+    .imagenes h2 {
+        font-size: 20px;
+    }
+
+    .imagenes p {
+        font-size: 10px;
+    }
+
+    /* TERCERA PARTE */
+
+    .take {
+        padding-top: 50px;
+        background: linear-gradient(168deg, white 50%, #00f5a4 50%);
+    }
+
+    .loo {
+        width: 200px;
+    }
+
+    .loo h2 {
+        font-size: 30px;
+    }
+
+    .img1 img {
+        padding-left: 70px;
+        width: 250px;
+    }
+
+    .loo p {
+        font-size: 10px;
+    }
+
+    .mitad {
+        padding-top: 50px;
+    }
+
+    .img2 img {
+        width: 250px;
+        padding-left: 50px;
+    }
+
+    .sa {
+        width: 350px;
+    }
+
+    .sa h2 {
+        font-size: 30px;
+    }
+
+    .sa p {
+        font-size: 10px;
+    }
+
+    /* CUARTA PARTE */
+
+    .ficha {
+        width: 200px;
+    }
+
+    .ficha h2 {
+        font-size: 20px;
+    }
+
+    .ficha p {
+        font-size: 10px;
+    }
+
+    .fich {
+        width: 200px;
+    }
+
+    .fich h2 {
+        font-size: 20px;
+    }
+
+    .fich p {
+        font-size: 10px;
+    }
+
+    span {
+        font-size: 40px;
+    }
+
+    /* QUINTA PARTE */
+
+    .im img {
+        width: 50px;
+    }
+
+    .im {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    /* ULTIMA PARTE */
+
+    .contact-info h1 {
+        font-size: 30px;
+    }
+
+    .contact-info p {
+        font-size: 10px;
+    }
+
+    .field {
+        font-size: 15px;
+    }
+
+    .field input {
+        padding: 0px 0px;
+    }
+
+    .field textarea {
+        height: 70px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 6px 6px;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+
+    .contact-form textarea {
+        height: 100px;
+    }
+
+    .btn-submit {
+        width: 60%;
+        margin: 20px auto 0;
+        padding: 10px 0;
+        font-size: 16px;
+    }
+
+    /* BOTONES */
+
+    .buton button {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+}
+
+@media (max-width:768px) and (min-width:481px) {
+
+    /* PRIMERA PARTE */
+
+    .get {
+        width: 100%;
+    }
+
+    .ear img {
+        width: 50px;
+    }
+
+    .ear {
+        gap: 100px;
+    }
+
+    nav h3 {
+        font-size: 13px;
+    }
+
+    .a {
+        padding: 50px;
+    }
+
+    .a h1 {
+        font-size: 25px;
+        width: 200px;
+    }
+
+    .a p {
+        font-size: 10px;
+        width: 300px;
+    }
+
+    /* SEGUNDA PARTE */
+
+    .pro h1 {
+        font-size: 25px;
+    }
+
+    .imagenes {
+        width: 150px;
+    }
+
+    .imagenes img {
+        width: 70px;
+    }
+
+    .imagenes h2 {
+        font-size: 15px;
+    }
+
+    .imagenes p {
+        font-size: 10px;
+    }
+
+    /* TERCERA PARTE */
+
+    .take {
+        padding-top: 50px;
+        background: linear-gradient(168deg, white 50%, #00f5a4 50%);
+    }
+
+    .loo {
+        width: 200px;
+        padding-left: 20px;
+    }
+
+    .loo h2 {
+        font-size: 25px;
+    }
+
+    .img1 img {
+        width: 200px;
+    }
+
+    .loo p {
+        font-size: 10px;
+    }
+
+    .mitad {
+        padding-top: 50px;
+    }
+
+    .img2 img {
+        width: 200px;
+        padding-left: 5px;
+    }
+
+    .sa {
+        width: 200px;
+    }
+
+    .sa h2 {
+        font-size: 25px;
+    }
+
+    .sa p {
+        font-size: 10px;
+    }
+
+    /* CUARTA PARTE */
+
+    .titu h1 {
+        font-size: 30px;
+    }
+
+    .ficha {
+        width: 100px;
+    }
+
+    .ficha h2 {
+        font-size: 20px;
+    }
+
+    .ficha p {
+        font-size: 10px;
+    }
+
+    .fich {
+        width: 100px;
+    }
+
+    .fich h2 {
+        font-size: 20px;
+    }
+
+    .fich p {
+        font-size: 10px;
+    }
+
+    span {
+        font-size: 30px;
+    }
+
+    .buton button {
+        padding: 5px 10px;
+    }
+
+    .free button {
+        padding: 5px 10px;
+    }
+
+    .fre button {
+        padding: 5px 10px;
+    }
+
+    /* QUINTA PARTE */
+
+    .im img {
+        width: 20px;
+    }
+
+    .im {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    /* ULTIMA PARTE */
+
+    .contact-section {
+        padding-left: 30px;
+    }
+
+    .contact-info h1 {
+        font-size: 25px;
+    }
+
+    .contact-info p {
+        font-size: 10px;
+    }
+
+    .field label {
+        font-size: 10px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 4px 4px;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+
+    .contact-form textarea {
+        height: 100px;
+    }
+
+    .btn-submit {
+        width: 60%;
+        margin: 20px auto 0;
+        padding: 10px 0;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+
+    footer p {
+        font-size: 10px;
+    }
+
+    .social a img {
+        width: 20px;
+    }
+}
+
+@media (min-width:480px) and (min-width352px) {
+
+    /* PRIMERA PARTE */
+
+    .get {
+        width: 100%;
+    }
+
+    header {
+        height: 10px;
+    }
+
+    .ear img {
+        width: 30px;
+    }
+
+    .ear {
+        gap: 10px;
+    }
+
+    nav h3 {
+        font-size: 10px;
+    }
+
+    .a {
+        padding: 50px;
+    }
+
+    .a h1 {
+        font-size: 25px;
+        width: 200px;
+    }
+
+    .a p {
+        font-size: 10px;
+        width: 300px;
+    }
+
+    /* SEGUNDA PARTE */
+
+    .pro h1 {
+        font-size: 25px;
+    }
+
+    .imagenes {
+        width: 150px;
+    }
+
+    .imagenes img {
+        width: 70px;
+    }
+
+    .imagenes h2 {
+        font-size: 15px;
+    }
+
+    .imagenes p {
+        font-size: 10px;
+    }
+
+    /* TERCERA PARTE */
+
+    .take {
+        padding-top: 50px;
+        background: linear-gradient(168deg, white 50%, #00f5a4 50%);
+    }
+
+    .loo {
+        width: 200px;
+        padding-left: 20px;
+    }
+
+    .loo h2 {
+        font-size: 25px;
+    }
+
+    .img1 img {
+        width: 200px;
+    }
+
+    .loo p {
+        font-size: 10px;
+    }
+
+    .mitad {
+        padding-top: 50px;
+    }
+
+    .img2 img {
+        width: 200px;
+        padding-left: 5px;
+    }
+
+    .sa {
+        width: 200px;
+    }
+
+    .sa h2 {
+        font-size: 25px;
+    }
+
+    .sa p {
+        font-size: 10px;
+    }
+
+    /* CUARTA PARTE */
+
+    .titu h1 {
+        font-size: 30px;
+    }
+
+    .ficha {
+        width: 100px;
+    }
+
+    .ficha h2 {
+        font-size: 20px;
+    }
+
+    .ficha p {
+        font-size: 10px;
+    }
+
+    .fich {
+        width: 100px;
+    }
+
+    .fich h2 {
+        font-size: 20px;
+    }
+
+    .fich p {
+        font-size: 10px;
+    }
+
+    span {
+        font-size: 30px;
+    }
+
+    .buton button {
+        padding: 5px 10px;
+    }
+
+    .free button {
+        padding: 5px 10px;
+    }
+
+    .fre button {
+        padding: 5px 10px;
+    }
+
+    /* QUINTA PARTE */
+
+    .im img {
+        width: 20px;
+    }
+
+    .im {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    /* ULTIMA PARTE */
+
+    .contact-section {
+        padding-left: 30px;
+    }
+
+    .contact-info h1 {
+        font-size: 25px;
+    }
+
+    .contact-info p {
+        font-size: 10px;
+    }
+
+    .field label {
+        font-size: 10px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        padding: 4px 4px;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+
+    .contact-form textarea {
+        height: 100px;
+    }
+
+    .btn-submit {
+        width: 60%;
+        margin: 20px auto 0;
+        padding: 10px 0;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+
+    footer p {
+        font-size: 10px;
+    }
+
+    .social a img {
+        width: 20px;
+    }
+}
